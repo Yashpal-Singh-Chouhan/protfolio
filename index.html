@@ -67,6 +67,7 @@
           <li><a href="#profile" class="active">Profile</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -134,153 +135,258 @@
       </div>
     </section>
 
+    <!-- ============ STORY: SAME QUESTION, TWO SCOREBOARDS ============ -->
+    <section class="story" id="story" aria-label="About me">
+      <div class="container story-grid">
+        <div class="story-col reveal">
+          <p class="eyebrow">At work</p>
+          <h2>Can this answer be trusted?</h2>
+          <p>
+            Most of what I build comes down to that question. In a RAG system it means three checks:
+            did we retrieve the right pages, did the model stay inside them, and can the reader see the source?
+            It’s why my medical assistant cites the exact page behind every answer, and why my thesis is on
+            detecting and reducing hallucinations in RAG systems.
+          </p>
+        </div>
+        <div class="story-divider" aria-hidden="true"><span></span></div>
+        <div class="story-col reveal">
+          <p class="eyebrow">Off the clock</p>
+          <h2>Does the number tell the whole story?</h2>
+          <p>
+            Same question, different scoreboard. I love watching cricket and digging into its stats.
+            A strike rate means little without the phase of the innings, and an average hides how it was built.
+            Checking the context before trusting a number is the habit I bring to every model I evaluate.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ EXPERIENCE ============ -->
     <section class="section" id="experience">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow"><span class="num">01</span> The innings</p>
+          <p class="eyebrow"><span class="num">01</span> Form guide</p>
           <h2>Experience</h2>
         </header>
 
-        <ol class="innings">
-          <li class="inning reveal">
-            <div class="inning-meta">
-              <span class="inning-no">Latest innings</span>
-              <span class="inning-date">Jan 2026 — Mar 2026</span>
-            </div>
-            <article class="inning-card">
-              <header>
-                <h3>AI/ML Intern</h3>
-                <p class="org">CortexGiga</p>
-              </header>
-              <dl class="figures">
-                <div><dt>Manual processing time</dt><dd>−40%</dd></div>
-                <div><dt>Inference efficiency</dt><dd>+35%</dd></div>
-                <div><dt>Real-time throughput</dt><dd>100+ <small>req/s</small></dd></div>
-                <div><dt>Workflows automated</dt><dd>3</dd></div>
-              </dl>
-              <ul class="bullets">
-                <li>Cut manual processing time by <strong>40%</strong> by building BERT-based text classification pipelines with Hugging Face Transformers and FastAPI, automating <strong>3 production workflows</strong>.</li>
-                <li>Improved inference efficiency of fine-tuned transformer models by <strong>35%</strong> through quantization and batching.</li>
-                <li>Served real-time model inference at <strong>100+ requests per second</strong> through <strong>4 async REST APIs</strong> built with FastAPI and Pydantic.</li>
-              </ul>
-              <ul class="tags"><li>BERT</li><li>Hugging Face</li><li>FastAPI</li><li>Pydantic</li><li>Quantization</li></ul>
-            </article>
-          </li>
+        <div class="roles">
+          <article class="role reveal">
+            <header class="role-head">
+              <h3>AI/ML Intern</h3>
+              <p class="org">CortexGiga</p>
+              <p class="role-date">Jan 2026 — Mar 2026</p>
+            </header>
+            <ul class="impacts">
+              <li>
+                <div class="impact-num"><span>40%</span><small>less manual processing time</small></div>
+                <div class="impact-body">
+                  <h4>BERT text classification pipelines</h4>
+                  <p>Built with Hugging Face Transformers and FastAPI, automating 3 production workflows.</p>
+                </div>
+              </li>
+              <li>
+                <div class="impact-num"><span>35%</span><small>better inference efficiency</small></div>
+                <div class="impact-body">
+                  <h4>Quantization and batching</h4>
+                  <p>Made fine-tuned transformer models cheaper and faster to run.</p>
+                </div>
+              </li>
+              <li>
+                <div class="impact-num"><span>100+</span><small>requests per second</small></div>
+                <div class="impact-body">
+                  <h4>Real-time model serving</h4>
+                  <p>Served inference through 4 async REST APIs built with FastAPI and Pydantic.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
 
-          <li class="inning reveal">
-            <div class="inning-meta">
-              <span class="inning-no">Previous innings</span>
-              <span class="inning-date">Aug 2025 — Oct 2025</span>
-            </div>
-            <article class="inning-card">
-              <header>
-                <h3>Research Intern</h3>
-                <p class="org">Kanchan Children Welfare &amp; Educational Society (NGO)</p>
-              </header>
-              <dl class="figures">
-                <div><dt>Rural schools</dt><dd>5+</dd></div>
-                <div><dt>Students interviewed</dt><dd>100+</dd></div>
-                <div><dt>Teachers interviewed</dt><dd>20+</dd></div>
-              </dl>
-              <ul class="bullets">
-                <li>Conducted field research at <strong>5+ rural schools</strong>, interviewing <strong>100+ students</strong> and <strong>20+ teachers</strong>.</li>
-                <li>Reported findings that shaped the NGO’s program and resource planning.</li>
-              </ul>
-              <ul class="tags"><li>Field research</li><li>Interviews</li><li>Reporting</li></ul>
-            </article>
-          </li>
-        </ol>
+          <article class="role reveal">
+            <header class="role-head">
+              <h3>Research Intern</h3>
+              <p class="org">Kanchan Children Welfare &amp; Educational Society (NGO)</p>
+              <p class="role-date">Aug 2025 — Oct 2025</p>
+            </header>
+            <ul class="impacts">
+              <li>
+                <div class="impact-num"><span>5+</span><small>rural schools visited</small></div>
+                <div class="impact-body">
+                  <h4>Field research</h4>
+                  <p>Conducted on-the-ground research across rural schools.</p>
+                </div>
+              </li>
+              <li>
+                <div class="impact-num"><span>120+</span><small>people interviewed</small></div>
+                <div class="impact-body">
+                  <h4>Students and teachers, heard first-hand</h4>
+                  <p>Interviewed 100+ students and 20+ teachers, then reported findings that shaped the NGO’s program and resource planning.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ============ PROJECTS ============ -->
     <section class="section section-alt" id="projects">
       <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow"><span class="num">02</span> Match highlights</p>
-          <h2>Projects</h2>
+        <header class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow"><span class="num">02</span> Match highlights</p>
+            <h2>Projects</h2>
+          </div>
+          <p class="section-note">Three shipped Generative AI applications. Each one has a short walk-through: pick a situation and follow it through the system.</p>
         </header>
 
         <div class="matches">
+          <!-- Medical RAG -->
           <article class="match reveal">
-            <header class="match-head">
-              <div>
-                <span class="match-no">Match 01</span>
-                <h3>Medical RAG Assistant</h3>
-                <p class="match-sub">Source-cited AI Q&amp;A</p>
-              </div>
+            <div class="match-info">
+              <span class="match-no">Match 01</span>
+              <h3>Medical RAG Assistant</h3>
+              <p class="match-sub">Source-cited AI Q&amp;A over a clinical handbook</p>
+              <dl class="scorecard">
+                <div><dt>Pages</dt><dd>173</dd></div>
+                <div><dt>Vectors</dt><dd>532</dd></div>
+                <div><dt>Endpoints</dt><dd>7</dd></div>
+              </dl>
+              <ul class="bullets">
+                <li>Embedded a 173-page clinical handbook into 532 semantic vectors in ChromaDB.</li>
+                <li>Mitigated hallucinations with top-4 retrieval, a context-only prompt and page-level citations with confidence scores.</li>
+                <li>7 FastAPI endpoints with streaming, rate-limit model fallback and chat-aware query rewriting; Dockerized backend with health checks and a Next.js frontend.</li>
+              </ul>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>ChromaDB</li><li>Gemini API</li><li>Docker</li><li>Next.js</li><li>PyMuPDF</li></ul>
               <div class="match-links">
                 <a href="https://github.com/Yashpal-Singh-Chouhan/Med-RAG" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg> Code</a>
                 <a href="https://frontend-pearl-eight-56.vercel.app/" target="_blank" rel="noopener noreferrer" class="live"><svg><use href="#i-ext"/></svg> Live demo</a>
               </div>
-            </header>
-            <dl class="scorecard">
-              <div><dt>Handbook pages</dt><dd>173</dd></div>
-              <div><dt>Semantic vectors</dt><dd>532</dd></div>
-              <div><dt>FastAPI endpoints</dt><dd>7</dd></div>
-              <div><dt>Retrieval</dt><dd>top-4</dd></div>
-            </dl>
-            <ul class="bullets">
-              <li>Built a medical Q&amp;A RAG pipeline, embedding a 173-page clinical handbook into 532 semantic vectors in ChromaDB.</li>
-              <li>Mitigated hallucinations with top-4 retrieval, a context-only prompt and page-level citations with confidence scores.</li>
-              <li>Delivered answers via 7 FastAPI endpoints with streaming, rate-limit model fallback and chat-aware query rewriting.</li>
-              <li>Containerized the backend with Docker (health checks) and shipped a Next.js frontend for upload and chat.</li>
-            </ul>
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>ChromaDB</li><li>Gemini API</li><li>Docker</li><li>Next.js</li><li>PyMuPDF</li></ul>
+            </div>
+            <div class="demo" data-demo="rag">
+              <p class="demo-title">Ask the handbook</p>
+              <div class="demo-scenarios" role="group" aria-label="Choose a situation"></div>
+              <label class="demo-toggle"><input type="checkbox" /> <span></span></label>
+              <ol class="demo-stages" aria-label="Pipeline stages"></ol>
+              <ul class="demo-log" aria-live="polite"></ul>
+              <p class="demo-note">A simplified walk-through of the pipeline, not live traffic.</p>
+            </div>
           </article>
 
+          <!-- DSA AI Coach -->
           <article class="match reveal">
-            <header class="match-head">
-              <div>
-                <span class="match-no">Match 02</span>
-                <h3>DSA AI Coach</h3>
-                <p class="match-sub">Adaptive learning platform</p>
-              </div>
+            <div class="match-info">
+              <span class="match-no">Match 02</span>
+              <h3>DSA AI Coach</h3>
+              <p class="match-sub">Adaptive learning platform with a Socratic mentor</p>
+              <dl class="scorecard">
+                <div><dt>Assessment Qs</dt><dd>24</dd></div>
+                <div><dt>Levels</dt><dd>3</dd></div>
+                <div><dt>Launch</dt><dd>0→1</dd></div>
+              </dl>
+              <ul class="bullets">
+                <li>A 24-question assessment profiles each learner and generates a personalized basic-to-advanced DSA roadmap.</li>
+                <li>Adaptive practice: per-topic mastery, spaced revision, 3 difficulty levels and Gemini-generated problems.</li>
+                <li>A Socratic AI mentor that gives hints, not answers, plus an in-browser Python and JavaScript code runner. React and Next.js on Vercel, FastAPI on Render, with auth and cloud sync.</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>Gemini API</li><li>Pyodide</li><li>Vercel</li><li>Render</li></ul>
               <div class="match-links">
                 <a href="https://github.com/Yashpal-Singh-Chouhan/DSA_AI" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg> Code</a>
                 <a href="https://dsa-ai-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer" class="live"><svg><use href="#i-ext"/></svg> Live demo</a>
               </div>
-            </header>
-            <dl class="scorecard">
-              <div><dt>Assessment questions</dt><dd>24</dd></div>
-              <div><dt>Difficulty levels</dt><dd>3</dd></div>
-              <div><dt>In-browser runtimes</dt><dd>2</dd></div>
-              <div><dt>Launch</dt><dd>0→1</dd></div>
-            </dl>
-            <ul class="bullets">
-              <li>Created a 24-question assessment that profiles each learner and generates a personalized basic-to-advanced DSA roadmap.</li>
-              <li>Engineered adaptive practice: per-topic mastery, spaced revision, 3 difficulty levels and Gemini-generated problems.</li>
-              <li>Designed a Socratic AI mentor that gives hints, not answers, plus an in-browser Python and JavaScript code runner.</li>
-              <li>Launched 0-to-1 with React and Next.js on Vercel and a FastAPI backend on Render, with auth and cloud sync.</li>
-            </ul>
-            <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>Gemini API</li><li>Pyodide</li><li>Vercel</li><li>Render</li></ul>
+            </div>
+            <div class="demo" data-demo="coach">
+              <p class="demo-title">Follow a learner</p>
+              <div class="demo-scenarios" role="group" aria-label="Choose a situation"></div>
+              <ol class="demo-stages" aria-label="Platform stages"></ol>
+              <ul class="demo-log" aria-live="polite"></ul>
+              <p class="demo-note">A simplified walk-through of how the platform responds, not a live session.</p>
+            </div>
           </article>
 
+          <!-- News Bias -->
           <article class="match reveal">
-            <header class="match-head">
-              <div>
-                <span class="match-no">Match 03</span>
-                <h3>News Bias Detector</h3>
-                <p class="match-sub">NLP analytics dashboard</p>
-              </div>
+            <div class="match-info">
+              <span class="match-no">Match 03</span>
+              <h3>News Bias Detector</h3>
+              <p class="match-sub">NLP analytics dashboard for Indian news</p>
+              <dl class="scorecard">
+                <div><dt>Outlets</dt><dd>4</dd></div>
+                <div><dt>Articles</dt><dd>300+</dd></div>
+                <div><dt>Sentiment gap</dt><dd>0.34</dd></div>
+              </dl>
+              <ul class="bullets">
+                <li>Profiled bias in 4 Indian news outlets across 300+ articles and 15 topics, finding a 0.34 average sentiment gap.</li>
+                <li>Automated scraping every 6 hours into SQLite, feeding a Streamlit dashboard with per-source bias heatmaps.</li>
+                <li>Generated LLaMA 3.3 explanations through a FAISS RAG pipeline with top-5 semantic retrieval.</li>
+              </ul>
+              <ul class="tags"><li>Python</li><li>spaCy</li><li>VADER</li><li>TextBlob</li><li>newspaper3k</li><li>SQLite</li><li>FAISS</li><li>LLaMA 3.3</li><li>Streamlit</li></ul>
               <div class="match-links">
                 <a href="https://github.com/Yashpal-Singh-Chouhan/News-Bias-Detector" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg> Code</a>
               </div>
-            </header>
-            <dl class="scorecard">
-              <div><dt>Indian outlets</dt><dd>4</dd></div>
-              <div><dt>Articles</dt><dd>300+</dd></div>
-              <div><dt>Topics</dt><dd>15</dd></div>
-              <div><dt>Avg. sentiment gap</dt><dd>0.34</dd></div>
-            </dl>
-            <ul class="bullets">
-              <li>Profiled bias in 4 Indian news outlets across 300+ articles and 15 topics, finding a 0.34 average sentiment gap.</li>
-              <li>Automated scraping every 6 hours into SQLite, feeding a Streamlit dashboard with per-source bias heatmaps.</li>
-              <li>Generated LLaMA 3.3 explanations through a FAISS RAG pipeline with top-5 semantic retrieval.</li>
-            </ul>
-            <ul class="tags"><li>Python</li><li>spaCy</li><li>VADER</li><li>TextBlob</li><li>newspaper3k</li><li>SQLite</li><li>FAISS</li><li>LLaMA 3.3</li><li>Streamlit</li></ul>
+            </div>
+            <div class="demo" data-demo="news">
+              <p class="demo-title">Run the pipeline</p>
+              <div class="demo-scenarios" role="group" aria-label="Choose a situation"></div>
+              <ol class="demo-stages" aria-label="Pipeline stages"></ol>
+              <ul class="demo-log" aria-live="polite"></ul>
+              <p class="demo-note">A simplified walk-through of the pipeline, not live data.</p>
+            </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY: THE INNINGS SO FAR ============ -->
+    <section class="section" id="journey">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="num">03</span> The innings so far</p>
+          <h2>Journey</h2>
+          <p class="section-note">Scroll down the pitch. The ball keeps pace with you.</p>
+        </header>
+
+        <div class="pitch-timeline" id="pitchTimeline">
+          <div class="pitch-track" aria-hidden="true">
+            <div class="pitch-fill"></div>
+            <div class="pitch-ball"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" /><path d="M7 5c5 5 5 17 0 22M25 5c-5 5-5 17 0 22" /></svg></div>
+          </div>
+
+          <ol class="milestones">
+            <li class="milestone">
+              <span class="ms-date">2022</span>
+              <h3>Took guard at VIT Bhopal</h3>
+              <p class="ms-place">Integrated M.Tech, Artificial Intelligence</p>
+              <p>Started a five-year integrated program in AI: data structures, machine learning, deep learning and NLP.</p>
+            </li>
+            <li class="gap" aria-hidden="true"><span>3 years later</span></li>
+            <li class="milestone">
+              <span class="ms-date">Aug 2025</span>
+              <h3>Out in the field</h3>
+              <p class="ms-place">Research Intern · Kanchan Children Welfare &amp; Educational Society</p>
+              <p>Field research at 5+ rural schools, interviewing 100+ students and 20+ teachers.</p>
+            </li>
+            <li class="gap" aria-hidden="true"><span>5 months later</span></li>
+            <li class="milestone">
+              <span class="ms-date">Jan 2026</span>
+              <h3>First innings in production ML</h3>
+              <p class="ms-place">AI/ML Intern · CortexGiga</p>
+              <p>BERT classification pipelines, quantized inference and real-time serving at 100+ requests per second.</p>
+            </li>
+            <li class="gap" aria-hidden="true"><span>This season</span></li>
+            <li class="milestone">
+              <span class="ms-date">2026</span>
+              <h3>Reviewing the decision</h3>
+              <p class="ms-place">Thesis · in progress</p>
+              <p>Hallucination detection and mitigation in RAG systems, including context reranking. Hawk-Eye for language models, more or less.</p>
+            </li>
+            <li class="gap" aria-hidden="true"><span>Next season</span></li>
+            <li class="milestone milestone-next">
+              <span class="ms-date">2027</span>
+              <h3>Ready for the next fixture</h3>
+              <p class="ms-place">Graduation expected</p>
+              <p>Looking for an AI Engineer role building LLM, RAG and NLP systems that people can trust.</p>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -289,7 +395,7 @@
     <section class="section" id="skills">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow"><span class="num">03</span> The wagon wheel</p>
+          <p class="eyebrow"><span class="num">04</span> The wagon wheel</p>
           <h2>Skills</h2>
           <p class="section-note">Each shot is a skill area; its length is the number of skills I list there. Pick one to see them.</p>
         </header>
@@ -347,7 +453,7 @@
     <section class="section section-alt" id="education">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow"><span class="num">04</span> The trophy cabinet</p>
+          <p class="eyebrow"><span class="num">05</span> The trophy cabinet</p>
           <h2>Education &amp; achievements</h2>
         </header>
 
@@ -394,7 +500,7 @@
     <section class="section" id="contact">
       <div class="container contact-grid">
         <div class="reveal">
-          <p class="eyebrow"><span class="num">05</span> Next fixture</p>
+          <p class="eyebrow"><span class="num">06</span> Next fixture</p>
           <h2 class="contact-title">Let’s build something<br />worth watching.</h2>
           <p class="contact-text">Open to AI Engineer roles, internships and collaborations on LLM, RAG and NLP systems.</p>
           <ul class="contact-list">
